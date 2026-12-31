@@ -223,6 +223,23 @@
   }
   .sub b { font-weight: 800; }
 
+  section.card.protect {
+    border: 1.5px solid var(--notice-line);
+    background: var(--notice-bg);
+    color: var(--notice-text);
+  }
+  section.card.protect h2 { margin-bottom: 8px; }
+  section.card.protect .note { margin: 0 0 12px; font-size: 14px; }
+  section.card.protect ol.steps > li::before {
+    background: var(--card);
+    color: var(--notice-text);
+  }
+  section.card.protect .step-t { font-size: 14.5px; }
+  section.card.protect .path {
+    background: var(--card);
+    color: var(--text);
+  }
+
   p.note { margin: 0 0 8px; font-size: 14.5px; }
   p.note:last-child { margin-bottom: 0; }
   .url {
@@ -295,12 +312,28 @@
     <li>MacroDroid 불필요</li>
   </ul>
 
+  <section class="card protect" aria-labelledby="protectTitle">
+    <h2 id="protectTitle">“‘기기 보호를 위해 앱 차단됨’이 뜨나요?”</h2>
+    <p class="note">한국에서는 외부에서 받은(사이드로드) 접근성 앱을 Google Play 프로텍트가 일괄 차단합니다. 이 앱은 <b>권한 0개 · 인터넷 없음</b>이고, 접근성 서비스(버튼을 누른 뒤 12초만 동작)를 쓰기 때문에 뜨는 안내예요. 아래처럼 잠깐만 꺼 두고 설치하세요.</p>
+    <ol class="steps">
+      <li>
+        <span class="step-t"><b>Play 스토어</b> → 오른쪽 위 <b>프로필</b> → <b>Play 프로텍트</b> → <b>⚙️ 설정</b></span>
+      </li>
+      <li>
+        <span class="step-t"><span class="path">Play 프로텍트로 앱 검사</span>를 잠시 <b>끄기</b></span>
+      </li>
+      <li>
+        <span class="step-t">다운로드한 <b>covenant-open-debug.apk</b> 설치 → <b>설치 끝나면 다시 켜기!</b></span>
+      </li>
+    </ol>
+  </section>
+
   <section class="card" aria-labelledby="installTitle">
     <h2 id="installTitle">설치와 접근성 설정 — 처음 한 번만 3단계</h2>
     <ol class="steps">
       <li>
         <span class="step-t">위 버튼으로 APK를 받아 설치</span>
-        <span class="step-d">‘출처를 알 수 없는 앱 설치’를 물으면 허용해 주세요. v1.0.0을 이미 설치했다면 그대로 덮어써 업데이트됩니다.</span>
+        <span class="step-d">‘출처를 알 수 없는 앱 설치’를 물으면 허용해 주세요. ‘기기 보호를 위해 앱 차단됨’이 뜨면 바로 위 <b>Play 프로텍트 안내</b>를 따라 주세요. v1.0.0을 이미 설치했다면 그대로 덮어써 업데이트됩니다.</span>
       </li>
       <li>
         <span class="step-t">앱을 열고 <b>접근성 설정 열기</b> → <b>매일성경반 열기</b> 켜기</span>
