@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="언약의 대화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7bd6a"/>
+      <stop offset="1" stop-color="#bd6a26"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(.88) translate(-256 -256)">
+    <g fill="#fff">
+      <rect x="241" y="92" width="30" height="128" rx="8"/>
+      <rect x="198" y="126" width="116" height="28" rx="9"/>
+      <path d="M92 254c56-26 118-22 164 2v150c-46-24-108-28-164-2V254z"/>
+      <path d="M420 254c-56-26-118-22-164 2v150c46-24 108-28 164-2V254z"/>
+    </g>
+    <path d="M256 258v146" stroke="#d98c3f" stroke-width="10" stroke-linecap="round"/>
+    <g fill="none" stroke="#e6a25a" stroke-width="9" stroke-linecap="round">
+      <path d="M118 300c30-9 62-8 90 2"/>
+      <path d="M118 336c30-9 62-8 90 2"/>
+      <path d="M304 302c28-10 60-11 90-2"/>
+      <path d="M304 338c28-10 60-11 90-2"/>
+    </g>
+  </g>
+</svg>

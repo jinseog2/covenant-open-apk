@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf6ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<title>언약의 대화</title>
+<meta name="description" content="‘언약의 대화’를 피클 앱에서 바로 여는 바로가기 페이지입니다.">
+<meta name="application-name" content="언약의 대화">
+<meta name="apple-mobile-web-app-title" content="언약의 대화">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20512%20512%22%20role=%22img%22%20aria-label=%22%EC%96%B8%EC%95%BD%EC%9D%98%20%EB%8C%80%ED%99%94%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id=%22bg%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%20%3Cstop%20offset=%220%22%20stop-color=%22#f7bd6a%22/%3E%20%3Cstop%20offset=%221%22%20stop-color=%22#bd6a26%22/%3E%20%3C/linearGradient%3E%20%3C/defs%3E%20%3Crect%20width=%22512%22%20height=%22512%22%20fill=%22url(#bg)%22/%3E%20%3Cg%20transform=%22translate(256%20256)%20scale(.88)%20translate(-256%20-256)%22%3E%20%3Cg%20fill=%22#fff%22%3E%20%3Crect%20x=%22241%22%20y=%2292%22%20width=%2230%22%20height=%22128%22%20rx=%228%22/%3E%20%3Crect%20x=%22198%22%20y=%22126%22%20width=%22116%22%20height=%2228%22%20rx=%229%22/%3E%20%3Cpath%20d=%22M92%20254c56-26%20118-22%20164%202v150c-46-24-108-28-164-2V254z%22/%3E%20%3Cpath%20d=%22M420%20254c-56-26-118-22-164%202v150c46-24%20108-28%20164-2V254z%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M256%20258v146%22%20stroke=%22#d98c3f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%20%3Cg%20fill=%22none%22%20stroke=%22#e6a25a%22%20stroke-width=%229%22%20stroke-linecap=%22round%22%3E%20%3Cpath%20d=%22M118%20300c30-9%2062-8%2090%202%22/%3E%20%3Cpath%20d=%22M118%20336c30-9%2062-8%2090%202%22/%3E%20%3Cpath%20d=%22M304%20302c28-10%2060-11%2090-2%22/%3E%20%3Cpath%20d=%22M304%20338c28-10%2060-11%2090-2%22/%3E%20%3C/g%3E%20%3C/g%3E%20%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root {
+    --bg: #fbf6ee;
+    --card: #ffffff;
+    --text: #2a2119;
+    --muted: #75695c;
+    --line: #eadfce;
+    --accent: #c2712b;
+    --accent-2: #a85a1b;
+    --accent-ink: #ffffff;
+    --shadow: 0 1px 2px rgba(90, 50, 10, .08), 0 10px 26px rgba(90, 50, 10, .12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17130f;
+      --card: #221c16;
+      --text: #f3ece2;
+      --muted: #b3a696;
+      --line: #3a3026;
+      --accent: #e79a4f;
+      --accent-2: #d4853a;
+      --accent-ink: #231407;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 26px rgba(0, 0, 0, .45);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    display: flex;
+  }
+  main {
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+    padding: 32px 22px calc(32px + env(safe-area-inset-bottom));
+    text-align: center;
+  }
+  .icon {
+    width: 104px;
+    height: 104px;
+    margin: 0 auto 18px;
+    border-radius: 26px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .icon svg { display: block; width: 100%; height: 100%; }
+  h1 {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: -.02em;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 16px;
+    color: var(--muted);
+  }
+  .open {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 60px;
+    margin-top: 28px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, var(--accent), var(--accent-2));
+    color: var(--accent-ink);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    text-decoration: none;
+    box-shadow: var(--shadow);
+    -webkit-tap-highlight-color: transparent;
+    transition: transform .08s ease, filter .15s ease;
+  }
+  .open:active { transform: scale(.98); filter: brightness(.96); }
+  .open:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .tip {
+    margin: 18px 0 0;
+    padding: 12px 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .tip b { color: var(--text); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <div class="icon" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f7bd6a"/>
+          <stop offset="1" stop-color="#bd6a26"/>
+        </linearGradient>
+      </defs>
+      <rect width="512" height="512" fill="url(#bg)"/>
+      <g transform="translate(256 256) scale(.88) translate(-256 -256)">
+        <g fill="#fff">
+          <rect x="241" y="92" width="30" height="128" rx="8"/>
+          <rect x="198" y="126" width="116" height="28" rx="9"/>
+          <path d="M92 254c56-26 118-22 164 2v150c-46-24-108-28-164-2V254z"/>
+          <path d="M420 254c-56-26-118-22-164 2v150c46-24 108-28 164-2V254z"/>
+        </g>
+        <path d="M256 258v146" stroke="#d98c3f" stroke-width="10" stroke-linecap="round"/>
+        <g fill="none" stroke="#e6a25a" stroke-width="9" stroke-linecap="round">
+          <path d="M118 300c30-9 62-8 90 2"/>
+          <path d="M118 336c30-9 62-8 90 2"/>
+          <path d="M304 302c28-10 60-11 90-2"/>
+          <path d="M304 338c28-10 60-11 90-2"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <h1>언약의 대화</h1>
+  <p class="sub">피클 앱에서 바로 열기</p>
+
+  <a class="open" href="pickle://mini-app?id=9546a396-6893-4383-8a21-27890323bff4">지금 바로 열기</a>
+
+  <p class="tip">홈 화면 아이콘 만드는 법:<br>브라우저 오른쪽 위 <b>⋮</b> → <b>홈 화면에 추가</b></p>
+</main>
+<script>
+(function () {
+  var TARGET = 'pickle://mini-app?id=9546a396-6893-4383-8a21-27890323bff4';
+  // ?manual=1 로 들어오면 자동 이동을 건너뛴다.
+  try {
+    if (new URLSearchParams(window.location.search).get('manual') === '1') return;
+  } catch (e) {
+    if (/[?&]manual=1(&|$)/.test(window.location.search)) return;
+  }
+  // 이 세션에서 이미 한 번 시도했으면 다시 시도하지 않는다(루프 방지).
+  try {
+    if (sessionStorage.getItem('qt_go_tried') === '1') return;
+    sessionStorage.setItem('qt_go_tried', '1');
+  } catch (e) {}
+  // 페이지가 뜬 뒤 딱 한 번만 자동으로 열어 본다. 실패해도 다시 시도하지 않으며,
+  // 위의 ‘지금 바로 열기’ 버튼은 언제든 누를 수 있다.
+  window.setTimeout(function () {
+    window.location.href = TARGET;
+  }, 250);
+})();
+</script>
+</body>
+</html>
