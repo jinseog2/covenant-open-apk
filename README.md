@@ -8,10 +8,10 @@
 
 | 폰 상태 | 이 주소를 눌렀을 때 |
 | --- | --- |
-| 앱이 설치되지 않음 | 다운로드 안내 페이지가 열림 → 큰 버튼으로 APK(약 821 KB · v1.0.1) 내려받기 |
+| 앱이 설치되지 않음 | 다운로드 안내 페이지가 열림 → 큰 버튼으로 APK(약 821 KB · v1.0.2) 내려받기 |
 | 앱이 설치됨 | '매일성경반 열기' 앱이 잡아 카카오톡 '언약교회 매일성경반' 채팅방으로 직행 |
 
-- APK 직링크: `https://github.com/jinseog2/covenant-open-apk/releases/download/v1.0.1/covenant-open-debug.apk`
+- APK 직링크: `https://github.com/jinseog2/covenant-open-apk/releases/download/v1.0.2/covenant-open-debug.apk`
 - 피클·카톡 안의 창에서 다운로드가 멈추면 페이지 위쪽 안내대로 **오른쪽 위 ⋮ → 브라우저에서 열기**(Chrome/삼성 인터넷/Brave)를 눌러 받으면 됩니다. 페이지에 `Chrome으로 열기` 보조 버튼도 있습니다.
 
 ## 이 앱이 하는 일
@@ -35,8 +35,8 @@
 
 ## 기술 정보
 
-- 패키지: `io.jinseog.covenantopen` · 버전 1.0.1 (versionCode 2)
-- APK: `covenant-open-debug.apk` — 840,973 bytes (약 821 KB), sha256 `ab0fba8a4965eaccf0248c11838320610774d3b096cc5a1879b880643684968b`
+- 패키지: `io.jinseog.covenantopen` · 버전 1.0.2 (versionCode 3)
+- APK: `covenant-open-debug.apk` — 841,005 bytes (약 821 KB), sha256 `68ccf629930eb60d21d3ca9048825f3ae612d7b4bb6f2cb346f275f4af92e86d`
 - minSdk 26 (Android 8.0) · targetSdk 35
 - 서명: APK Signature Scheme v2 (Android Debug 키 — EP 출퇴근 자동과 같은 debug 키)
 - 앱 링크: `https://jinseog2.github.io` + `pathPrefix /covenant-open-apk/` (`android:pathPrefix`) — 이 페이지 경로만 받고 다른 `jinseog2.github.io` 페이지는 가로채지 않습니다.
@@ -44,5 +44,6 @@
 
 ## 변경 기록
 
+- **v1.0.2** (2026-12-31): 방을 연 직후(12초 안에) 뒤로 나오면 다시 방으로 들어가던 버그 수정. 방 목록·검색 결과에서 방을 누르는 순간 12초 깃발을 즉시 해제(한 번 누르고 끝). 이미 방 안인지 알아보는 판별에 접근성 설명(`desc`)의 방 이름도 포함.
 - **v1.0.1** (2026-12-31): 묵상 나눔 링크를 GitHub Releases `.apk` 직링크에서 GitHub Pages 안내·다운로드 페이지로 변경(인앱 브라우저에서 다운로드가 멈추는 문제 대응). 앱 링크 규격 `jinseog2.github.io` + `pathPrefix /covenant-open-apk/`.
 - **v1.0.0** (2026-12-31): 첫 배포. `github.com` 정확 경로(`android:path`) 링크.
